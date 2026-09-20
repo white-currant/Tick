@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+    <channel>
+        <title>Tick</title>
+        <link>https://raw.githubusercontent.com/white-currant/Tick/main/appcast.xml</link>
+        <description>Обновления Tick</description>
+        <language>ru</language>
+        <!-- Пункты релизов добавляются сюда скриптом Scripts/release.sh -->
+        <item>
+            <title>Версия 1.4</title>
+            <pubDate>Sat, 19 Sep 2026 12:25:26 +0000</pubDate>
+            <sparkle:version>5</sparkle:version>
+            <sparkle:shortVersionString>1.4</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure
+                url="https://github.com/white-currant/Tick/releases/download/v1.4/Tick-1.4.zip"
+                length="1750823"
+                type="application/octet-stream"
+                sparkle:edSignature="KPFuwF8Krr77Cor5+DWdN50o6xhjmSmE3s58aoGzafC5+wK0/RlZ5bvwhBj6yroXcCn3D15A8cjt9CD5XmmxAA==" />
+        </item>
+        <item>
+            <title>Версия 1.3</title>
+            <pubDate>Sat, 19 Sep 2026 11:02:45 +0000</pubDate>
+            <sparkle:version>4</sparkle:version>
+            <sparkle:shortVersionString>1.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure
+                url="https://github.com/white-currant/Tick/releases/download/v1.3/Tick-1.3.zip"
+                length="1750154"
+                type="application/octet-stream"
+                sparkle:edSignature="6BAdChl9soyQMEYI/qFIFf8bExTF2kZntHT7vlsbf3TwLETjY5I234fkiV+qEPCQeWRxm3Bekv/VugNxI7jsBQ==" />
+        </item>
+        <item>
+            <title>Версия 1.2</title>
+            <pubDate>Sat, 19 Sep 2026 10:14:47 +0000</pubDate>
+            <sparkle:version>3</sparkle:version>
+            <sparkle:shortVersionString>1.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure
+                url="https://github.com/white-currant/Tick/releases/download/v1.2/Tick-1.2.zip"
+                length="1731434"
+                type="application/octet-stream"
+                sparkle:edSignature="46YmMsL9P0Mr/7Sxjlym4uIwCL9gGyDs9WXesYHpNOlR1FwfzFr2/huFeV4MasjX1c+F4W3d3Bx9Y/RMGth7Bw==" />
+        </item>
+        <item>
+            <title>Версия 1.1</title>
+            <pubDate>Fri, 18 Sep 2026 23:37:39 +0000</pubDate>
+            <sparkle:version>2</sparkle:version>
+            <sparkle:shortVersionString>1.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure
+                url="https://github.com/white-currant/Tick/releases/download/v1.1/Tick-1.1.zip"
+                length="1685691"
+                type="application/octet-stream"
+                sparkle:edSignature="JEicJCoAFLlmEEM8lvz6mIeX9TKqLEr9z/62ZQ5YZQTEm6wvxD3CW3ljbB1DiW/y2pC4M7GLvNfoRFCgLw98CA==" />
+        </item>
+    </channel>
+</rss>
