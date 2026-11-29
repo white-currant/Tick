@@ -7,6 +7,18 @@
         <language>ru</language>
         <!-- Пункты релизов добавляются сюда скриптом Scripts/release.sh -->
         <item>
+            <title>Версия 1.5.1</title>
+            <pubDate>Sun, 29 Nov 2026 23:22:10 +0000</pubDate>
+            <sparkle:version>7</sparkle:version>
+            <sparkle:shortVersionString>1.5.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure
+                url="https://github.com/white-currant/Tick/releases/download/v1.5.1/Tick-1.5.1.zip"
+                length="1779432"
+                type="application/octet-stream"
+                sparkle:edSignature="wh3qKUXzvXpY3C+dI2hgG2pXWZaxFy2vPRyrwyCN00YD3j2jvXRsA6Rn+lLvXrIzhIsfWB5s/mIpd6wd8opvCw==" />
+        </item>
+        <item>
             <title>Версия 1.5</title>
             <pubDate>Sun, 29 Nov 2026 23:13:33 +0000</pubDate>
             <sparkle:version>6</sparkle:version>
